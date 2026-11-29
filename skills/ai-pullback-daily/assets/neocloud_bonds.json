@@ -516,6 +516,34 @@
         "status": "priced",
         "purpose": "Finance ~$47.3bn of NVIDIA Rubin GPU equipment leased to SpaceX for ~5 years",
         "source": "Bloomberg via https://finance.yahoo.com/technology/ai/articles/spacex-sells-32-billion-ai-234112045.html (HTTP 200, article 2026-11-20): priced 'on Thursday' -> 2026-11-19 inferred; Class A3 yield 8.259% vs avg US high-grade 5.95% that day; ~$26bn pre-committed, final ~$6bn of A3 offered Thursday; Goldman Sachs and Apollo ran the deal; CreditSights called pricing 'really wide'. Other tranche terms, ratings, initial talk, OID not disclosed -> null. Likely funds the xAI/Apollo GPU master finance lease commitment (CCIR row 2026-10-24, SpaceX 8-K acc. 0001104659-26-118614) — relation not confirmed. Fixed yield; no SOFR spread. Issuer is not a neocloud; AI compute financing."
+      },
+      {
+        "date": "2026-11-26",
+        "issuer": "GMI Cloud (Nvidia cloud partner)",
+        "instrument": "Loan to finance chips for a Thai data center (STT GDC-hosted) expected to serve Tencent",
+        "size_usd_mm": 300,
+        "base_rate": null,
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": null,
+        "status": "postponed",
+        "purpose": "Buy Nvidia AI chips for Thai facility serving Tencent",
+        "source": "Bloomberg via QuantoSei 2026-11-26 https://news.quantosei.com/2026/11/26/data-center-deals-stall-as-lenders-pause-after-chip-curbs/ (HTTP 200): 'at least one fund has stayed out of the loan' after new US chip curbs. Launch reported Bloomberg 2026-09-17 (w.media https://w.media/gmi-cloud-seeks-us-300-million-to-buy-ai-chips-for-thai-facility-hosted-by-stt-gdc/, search snippet), yields talked in low-teens (not a spread). Not described as cancelled; 'postponed' is nearest enum, source word is partial lender withdrawal / stall. date = report date. Terms not disclosed -> null. Secondary source only."
+      },
+      {
+        "date": "2026-11-26",
+        "issuer": "Digital Halo (Partners Group-backed)",
+        "instrument": "Fully underwritten loan for a Malaysian data center serving Alibaba",
+        "size_usd_mm": 372,
+        "base_rate": null,
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": null,
+        "status": "postponed",
+        "purpose": "Malaysian data center serving Alibaba",
+        "source": "Bloomberg via QuantoSei 2026-11-26 https://news.quantosei.com/2026/11/26/data-center-deals-stall-as-lenders-pause-after-chip-curbs/ (HTTP 200): one bank opted out of the fully underwritten loan, other lenders raising questions. Not described as cancelled; 'postponed' is nearest enum. date = report date. Not a neocloud issuer; AI/data center project loan. Secondary source only; issuer name not corroborated elsewhere in this run."
       }
     ]
   },
