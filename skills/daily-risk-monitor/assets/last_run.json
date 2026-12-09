@@ -2,19 +2,19 @@
   "signals": {
     "1": {
       "state": "🟢",
-      "notes": "HY OAS 3.55% @12-04，4周 +13bp（0.28× 自身 p95 46bp）；SPX 未创新高；IG 0.94%(+1bp,线12)/BBB 1.18%(+2bp,线14) 观察腿不计数；分化 none"
+      "notes": "HY OAS 3.63% @12-07，4周 +29bp（0.63× 自身 p95 46bp）；SPX 未创新高；IG 0.96%(+5bp,线12)/BBB 1.21%(+8bp,线14) 观察腿不计数；分化 none"
     },
     "2": {
       "state": "🟢",
-      "notes": "SPX 12-07 收 7222.54 未创 252 日收盘新高（距 10-06 高点 −7.63%）→前提不成立；barchart JS 空壳 / stockcharts 405 / 检索无当期，比例本身未取得"
+      "notes": "SPX 12-08 收 7257.08 未创 252 日收盘新高（距 10-06 高点 −7.19%）→前提不成立；barchart JS 空壳 / stockcharts 405 / 检索无当期，比例本身未取得"
     },
     "3": {
       "state": "⚪️",
-      "notes": "Flow Show/ZeroHedge/Reuters/MarketWatch/BI/FT/Mitrade/x.com 两轮检索无 10-16 之后读数；上次 7.4 @2026-10-16，滞后 7 周"
+      "notes": "Flow Show/Newsquawk/ZeroHedge/Reuters/BI/MarketWatch/x.com 两轮检索无 10-16 之后读数；上次 7.4 @2026-10-16，滞后 7 周"
     },
     "4": {
       "state": "🟡",
-      "notes": "VIX 21.67 < VIX3M 22.54 @12-04（FRED 同源同日），正价差 +0.87，VIX/VIX3M 0.961，距倒挂 <10%"
+      "notes": "VIX 23.26 < VIX3M 23.80 @12-07（FRED 同源同日），正价差 +0.54，VIX/VIX3M 0.977，距倒挂 <10%"
     },
     "5": {
       "state": "🟢",
@@ -25,8 +25,8 @@
       "notes": "SPX 未创新高→前提不成立；stockcharts $NYAD 405、检索无同构造读数"
     },
     "7": {
-      "state": "🟢",
-      "notes": "NAAIM 48.6 @2026-12-02 周（前周 54.5），第二级转载 TheStreet 12-04；naaim.org 订阅制"
+      "state": "⚪️",
+      "notes": "naaim.org 订阅制无读数 / ycharts 空正文 / 两轮检索无 12-02 之后读数；上次 48.6 @2026-12-02 周，滞后 1 周"
     },
     "8": {
       "state": "🟢",
@@ -34,11 +34,11 @@
     },
     "9": {
       "state": "🟢",
-      "notes": "CNN F&G 31.97 fear @12-07 收盘；1周前 32.46，1月前 24.35，30日峰值 43.2 @12-02"
+      "notes": "CNN F&G 30.63 fear @12-08 收盘；1周前 43.2，1月前 31.51，30日峰值 43.2 @12-02"
     },
     "10": {
       "state": "⚪️",
-      "notes": "cboe 日页 Equity 值无交易日期、带 dt 参数同值，不用；上次 0.47 @2026-12-03，滞后 5 天（0.7 周）"
+      "notes": "cboe 日页 Equity 值无交易日期、带 dt 参数同值，不用；上次 0.47 @2026-12-03，滞后 6 天（0.9 周）"
     },
     "11": {
       "state": "🟡",
@@ -46,15 +46,15 @@
     },
     "12": {
       "state": "⚪️",
-      "notes": "GuruFocus 403、openinsider 503 无方向性观察；上次 0.23 @2026-07，滞后 18 周"
+      "notes": "GuruFocus 403、openinsider 503 ×2 无方向性观察；上次 0.23 @2026-07，滞后 18 周"
     },
     "13": {
       "state": "🔴",
-      "notes": "IPO 金额 YTD $230.3B +532.8%（扣最大单案 $81.34B 后仍 +309.3%）；件数 124 −36.7% @12-08 Renaissance"
+      "notes": "IPO 金额 YTD $230.3B +528.4%（扣最大单案 $81.34B 后仍 +306.4%）；件数 124 −37.4% @12-09 Renaissance"
     },
     "14": {
       "state": "🟢",
-      "notes": "BTC +0.0053% / ETH +0.0100% / SOL −0.0005% 每8h，Hyperliquid（Binance 451）"
+      "notes": "BTC +0.0065% / ETH +0.0100% / SOL −0.0012% 每8h，Hyperliquid（Binance 451）"
     },
     "15": {
       "state": "⚪️",
@@ -62,35 +62,35 @@
     },
     "16": {
       "state": "🔴",
-      "notes": "CoinGecko 55.32% @12-08；24h +3.53%（相对，上升）；7d −5.58%（相对，−3.27pt，基准 12-01 同源）>3% 触发"
+      "notes": "CoinGecko 55.63% @12-09；24h +3.26%（相对，上升）；7d −3.68%（相对，−2.13pt，基准 12-02 同源）>3% 触发"
     },
     "17": {
       "state": "🔴",
-      "notes": "稳定币 $241.19B @12-08，7d −$1.42B 净流出；14d −$3.04B；1d +$0.41B"
+      "notes": "稳定币 $241.73B @12-09，7d −$0.48B 净流出；14d −$1.72B；1d +$0.53B"
     },
     "18": {
       "state": "🟢",
-      "notes": "隐含跳空 SP500 +0.37% / XYZ100 +0.67%（对 --from-fred 12-07 收盘，滞后 1 天）；资金费率年化 +5.47%/+2.67%"
+      "notes": "隐含跳空 SP500 −0.08%（对 FRED 12-07 收盘，滞后 2 天）/ XYZ100 −0.89%（对 12-08 收盘，滞后 1 天）；资金费率年化 +5.47%/+5.47%"
     },
     "19": {
       "state": "🟢",
-      "notes": "SPX −1.02% = 0.58σ @12-07；BTC +0.33% = 0.07σ @12-08（未收盘日K）"
+      "notes": "SPX +0.48% = 0.28σ @12-08；BTC +1.89% = 0.40σ @12-09（未收盘日K）"
     },
     "20": {
       "state": "🔴",
-      "notes": "VRP −6.25（FRED VIX 21.67 @12-04 − RV20 27.92 @12-04，同日）为负"
+      "notes": "VRP −4.84（FRED VIX 23.26 @12-07 − RV20 28.10 @12-07，同日）为负"
     },
     "21": {
       "state": "🟢",
-      "notes": "SPY −0.95% @12-07 未跌逾 1% → 不适用"
+      "notes": "SPY +0.45% @12-08 未跌逾 1% → 不适用"
     },
     "22": {
       "state": "🟢",
-      "notes": "RSP −0.91% vs SPY −0.95%，+0.04pt @12-07，广度一致（普跌）"
+      "notes": "RSP 0.00% vs SPY +0.45%，−0.45pt @12-08，广度一致（RSP 平盘经 60m K 线复核属实）"
     },
     "23": {
       "state": "🟢",
-      "notes": "T10Y2Y +0.22 / T10Y3M +0.64 @12-07，30日内未倒挂"
+      "notes": "T10Y2Y +0.18 / T10Y3M +0.64 @12-08，30日内未倒挂"
     },
     "24": {
       "state": "🟢",
@@ -102,7 +102,7 @@
     },
     "26": {
       "state": "🟡",
-      "notes": "SPX 7222.54 vs 200DMA 7368.83，−1.99%，斜率 +0.60%，站稳连续 0 日 @12-07 → 过渡"
+      "notes": "SPX 7257.08 vs 200DMA 7370.92，−1.54%，斜率 +0.58%，站稳连续 0 日 @12-08 → 过渡"
     },
     "27": {
       "state": "🔴",
@@ -110,7 +110,7 @@
     },
     "28": {
       "state": "⚪️",
-      "notes": "multpl.com curl exit 35 ×2 + web_fetch 503；上次 36.44 @2026-11-20，滞后 2.6 周（18 天）"
+      "notes": "multpl.com curl exit 35 ×2 + web_fetch 503；上次 36.44 @2026-11-20，滞后 2.7 周（19 天）"
     },
     "29": {
       "state": "🟡",
@@ -123,66 +123,55 @@
   },
   "hard_thresholds": {
     "1": {
-      "symbol": "❌",
-      "name": "VIX 突破并站稳（>25 且连续 3 个交易日）",
-      "notes": "FRED VIXCLS 12-02 18.38 / 12-03 18.46 / 12-04 21.67 → 未连 3 日 >25"
+      "notes": "FRED VIXCLS 12-03 18.46 / 12-04 21.67 / 12-07 23.26 → 未连 3 日 >25；23.26 距 25 <10%",
+      "symbol": "⚠️",
+      "name": "VIX 突破并站稳（>25 且连续 3 个交易日）"
     },
     "2": {
+      "notes": "8月 1,453,832 / 9月 1,480,054↑ / 10月 1,448,360↓ → 连减 1/3 个月，部分成立",
       "symbol": "⚠️",
-      "name": "Margin Debt 月减（连续 3 个月）",
-      "notes": "8月 1,453,832 / 9月 1,480,054↑ / 10月 1,448,360↓ → 连减 1/3 个月，部分成立"
+      "name": "Margin Debt 月减（连续 3 个月）"
     },
     "3": {
+      "notes": "HY OAS 3.63% @12-07 < 4.5%",
       "symbol": "❌",
-      "name": "HY Spread 扩张（>4.5%）",
-      "notes": "HY OAS 3.55% @12-04 < 4.5%"
+      "name": "HY Spread 扩张（>4.5%）"
     },
     "4": {
+      "notes": "F&G 30.63 @12-08；30日峰值 43.2 未曾 >75，脚本回 false",
       "symbol": "❌",
-      "name": "Fear & Greed 从高位回落（>75 跌回 <50）",
-      "notes": "F&G 31.97 @12-07；30日峰值 43.2 未曾 >75，脚本回 false"
+      "name": "Fear & Greed 从高位回落（>75 跌回 <50）"
     },
     "5": {
+      "notes": "SPX 未创新高（距 10-06 高点 −7.19%），前提不成立",
       "symbol": "❌",
-      "name": "A/D Line 顶背离（SPX 新高但 A/D 未创新高）",
-      "notes": "SPX 未创新高（距 10-06 高点 −7.63%），前提不成立"
+      "name": "A/D Line 顶背离（SPX 新高但 A/D 未创新高）"
     },
     "6": {
+      "notes": "BofA 无 10-16 之后读数；上次 7.4 @2026-10-16，滞后 7 周",
       "symbol": "⚪️",
-      "name": "BofA Bull & Bear（>8.0）",
-      "notes": "BofA 无 10-16 之后读数；上次 7.4 @2026-10-16，滞后 7 周"
+      "name": "BofA Bull & Bear（>8.0）"
     },
     "7": {
+      "notes": "GuruFocus 403 / openinsider 503；上次 0.23 @2026-07，滞后 18 周",
       "symbol": "⚪️",
-      "name": "Insider Buy/Sell（<0.17）",
-      "notes": "GuruFocus 403 / openinsider 503；上次 0.23 @2026-07，滞后 18 周"
+      "name": "Insider Buy/Sell（<0.17）"
     }
   },
   "tracks": {
     "strategic": {
-      "baseline_pct": 100,
-      "trigger_count": 0,
-      "valuation_env": "🔴"
+      "baseline_pct": 100
     },
     "tactical": {
       "state": "🟡",
-      "factor": 1.0,
       "above_200dma": false,
       "dma200_slope_positive": true
     }
   },
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08 08:06:41+0000",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09 08:06:53+0000",
   "written_by": "snapshot.py",
   "history": [
-    {
-      "date": "2026-11-24",
-      "trigger_count": 0,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": false
-    },
     {
       "date": "2026-11-25",
       "trigger_count": 1,
@@ -281,6 +270,14 @@
     },
     {
       "date": "2026-12-08",
+      "trigger_count": 0,
+      "unknown_count": 2,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-09",
       "trigger_count": 0,
       "unknown_count": 2,
       "strategic_baseline_pct": 100,
