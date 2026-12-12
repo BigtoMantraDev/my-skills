@@ -26,7 +26,7 @@
       "quote": {
         "price": 78.276,
         "as_of": "2026-12-11",
-        "source": "onvista https://www.onvista.de/anleihen/A4EWUB (HTTP 200, 1st attempt); ISIN USU2069EAE06; fetched 2026-12-12 (Saturday, venues closed). Venue Baader Trading (Echtzeit) 78,276 % 'gestern, 21:56:12' (= 2026-12-11; timezone not labelled), change +0,705 / +0,91 %, volume 'unbekannt'; bid 75,866 / ask 80,685 @21:56 (1.200.000 Stk. each); last price equals bid/ask midpoint. Later print than stored Baader 78,180 @21:09:13 (same day). Other venues: Frankfurt (verzoegert) 77,720 % 'gestern, 07:02:04', 0 Nom.; Quotrix last 97,782 % dated 07.07.2026 (stale), bid 75,652 / ask 80,659 @20:26. Kursdatum 11.12.2026, Berechnungskurs 76,485 %, Berechnungszeitpunkt 12.12.2026, Stueckzinsen 4,759 %. Not labelled clean/dirty; treated as clean. Not labelled a closing/Schluss print.",
+        "source": "onvista https://www.onvista.de/anleihen/A4EWUB (HTTP 200, 1st attempt); ISIN USU2069EAE06; fetched 2026-12-12 (Saturday, venues closed). Venue Baader Trading (Echtzeit) 78,276 % 'gestern, 21:56:12' (= 2026-12-11; timezone not labelled), change +0,705 / +0,91 %, volume 'unbekannt'; bid 75,866 / ask 80,685 @21:56 (1.200.000 Stk. each). Other venues: Frankfurt (verzoegert) 77,720 % 'gestern, 07:02:04', 0 Nom.; Quotrix last 97,782 % dated 07.07.2026 (stale), bid 75,652 / ask 80,659 @20:26. Kursdatum 11.12.2026, Berechnungskurs 76,485 %, Berechnungszeitpunkt 12.12.2026, Stueckzinsen 4,759 %. Same print as already stored. Not labelled clean/dirty (Stueckzinsen shown separately); treated as clean. Not labelled a closing/Schluss print.",
         "quote_kind": "close_clean"
       }
     },
@@ -47,7 +47,7 @@
       "quote": {
         "price": 77.27,
         "as_of": "2026-12-11",
-        "source": "onvista https://www.onvista.de/anleihen/A4EUCN (HTTP 200, 1st attempt); ISIN USU2069EAC40; fetched 2026-12-11 ~17:05 ET post-close (European venues closed). Venue Frankfurt (verzoegert) 77,270 % 'heute, 16:20:06' (CET reading = 10:20:06 ET; UTC reading = 17:20:06 CET = 11:20:06 ET), change -0,920 / -1,18 %, 0 Nom.; Frankfurt bid/ask shown as 0,000. Other venues: Duesseldorf (Echtzeit) 76,460 % 'heute, 08:04:21', change -1,580 / -2,02 %, 0 Nom.; Quotrix (Echtzeit) last 84,444 % dated 11.11.2026 13:41:43 (stale), bid 77,270 (50.000 Stk.) / ask 81,911 (0 Stk.) @18:45 (column mapping per fetch tool's best reading). Kursdatum 11.11.2026, Berechnungskurs 84,444 % (stale Quotrix), Berechnungszeitpunkt 11.12.2026, Stueckzinsen 2,031 %. Schlusskurs Vortag not shown. Not labelled clean/dirty; treated as clean. Latest print shown at post-close fetch = Frankfurt 16:20:06, zero nominal volume; page does not label it a closing/Schluss print; no later print visible.",
+        "source": "onvista https://www.onvista.de/anleihen/A4EUCN (HTTP 200, 1st attempt); ISIN USU2069EAC40; fetched 2026-12-12 (Saturday, venues closed). Venue Frankfurt (verzoegert) 77,270 % 'gestern, 16:20:06' (= 2026-12-11), change -0,920 / -1,18 %, 0 Nom.; bid/ask not shown. Other venues: Duesseldorf (Echtzeit) 76,460 % 'gestern, 08:04:21', 0 Nom.; Quotrix last 84,444 % dated 11.11.2026 (stale), bid 77,270 (50.000 Stk.) / ask 81,911 (0 Stk.) @18:45. Kursdatum 11.11.2026, Berechnungskurs 84,444 % (stale Quotrix), Berechnungszeitpunkt 12.12.2026, Stueckzinsen 2,058 %. Same print as already stored. Not labelled clean/dirty; treated as clean. Zero nominal volume; not labelled a closing/Schluss print.",
         "quote_kind": "close_clean"
       }
     },
@@ -67,7 +67,7 @@
       "quote": {
         "price": 78.725,
         "as_of": "2026-12-11",
-        "source": "onvista https://www.onvista.de/anleihen/A4EEQ4 (HTTP 200, 1st attempt); ISIN USU2069EAB66; fetched 2026-12-11 ~17:05 ET post-close (European venues closed). Only venue Frankfurt (verzoegert) 78,725 % 'heute, 07:02:04' (CET reading = 01:02:04 ET; UTC reading = 08:02:04 CET = 02:02:04 ET), change -1,025 / -1,29 %, 0 Nom.; bid/ask not reliably shown (spread 0,000). Kursdatum 10.12.2026, Berechnungskurs 79,750 %, Berechnungszeitpunkt 11.12.2026, Stueckzinsen 3,325 %. Schlusskurs Vortag not shown. Not labelled clean/dirty; treated as clean. Only print of the day = opening-time print with zero nominal volume (same print as read in the morning fetch; no later print on this venue); not labelled a closing/Schluss print.",
+        "source": "onvista https://www.onvista.de/anleihen/A4EEQ4 (HTTP 200, 1st attempt); ISIN USU2069EAB66; fetched 2026-12-12 (Saturday, venues closed). Only venue Frankfurt (verzoegert) 78,725 % 'gestern, 07:02:04' (= 2026-12-11), change -1,025 / -1,29 %, 0 Nom.; bid/ask not shown. Kursdatum 11.12.2026, Berechnungskurs 78,725 %, Berechnungszeitpunkt 12.12.2026, Stueckzinsen 3,350 %. Same print as already stored (opening-time print, zero nominal volume, no later print on this venue). Not labelled clean/dirty; treated as clean. Not labelled a closing/Schluss print.",
         "quote_kind": "close_clean"
       }
     },
@@ -88,7 +88,7 @@
       "quote": {
         "price": 75.621,
         "as_of": "2026-12-11",
-        "source": "onvista https://www.onvista.de/anleihen/A4EWUD (HTTP 200, 1st attempt); ISIN XS3333139288; EUR; fetched 2026-12-12 (Saturday). Venue Baader Trading (Echtzeit) 75,621 % 'gestern, 21:59:18' (= 2026-12-11; timezone not labelled), change -0,430 / -0,57 %, volume 'unbekannt'; bid 74,321 / ask 76,920 @21:59 (1.000.000 Stk. each); spread 2,599 / 3,38 %; last price equals bid/ask midpoint. Later print than stored Baader 75,620 @21:21:07 (same day). Other venues: Stuttgart 73,147 % 'gestern, 20:46:42', 0 Nom.; Frankfurt (verzoegert) 75,835 % dated 20.11.2026 (stale). Kursdatum 11.12.2026, Berechnungskurs 75,750 %, Berechnungszeitpunkt 12.12.2026, Stueckzinsen 4,250 %. Not labelled clean/dirty; treated as clean. Not labelled a closing/Schluss print.",
+        "source": "onvista https://www.onvista.de/anleihen/A4EWUD (HTTP 200, 1st attempt); ISIN XS3333139288; EUR; fetched 2026-12-12 (Saturday). Venue Baader Trading (Echtzeit) 75,621 % 'gestern, 21:59:18' (= 2026-12-11; timezone not labelled), change -0,430 / -0,57 %, volume 'unbekannt'; bid 74,321 / ask 76,920 @21:59 (1.000.000 Stk. each). Other venues: Stuttgart 73,147 % 'gestern, 20:46:42', 0 Nom.; Frankfurt (verzoegert) 75,835 % dated 20.11.2026 (stale). Kursdatum 11.12.2026, Berechnungskurs 75,750 %, Berechnungszeitpunkt 12.12.2026, Stueckzinsen 4,250 %. Same print as already stored. Not labelled clean/dirty; treated as clean. Not labelled a closing/Schluss print. EUR bond: absolute spread N/A (EUR HY relative only).",
         "quote_kind": "close_clean"
       }
     },
