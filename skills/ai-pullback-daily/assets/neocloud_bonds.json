@@ -24,9 +24,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 78.18,
+        "price": 78.276,
         "as_of": "2026-12-11",
-        "source": "onvista https://www.onvista.de/anleihen/A4EWUB (HTTP 200, 1st attempt); ISIN USU2069EAE06; fetched 2026-12-11 ~17:05 ET post-close (European venues closed). Venue Baader Trading 78,180 % 'heute, 21:09:13' (CET reading = 15:09:13 ET; UTC reading = 22:09:13 CET = 16:09:13 ET), change +0,610 / +0,79 %, volume 'unbekannt'; bid 75,630 / ask 80,730 @21:09 (1.200.000 Stk. each). Other venues: Frankfurt (verzoegert) 77,720 % 'heute, 07:02:04', change -1,145 / -1,45 %, 0 Nom.; Quotrix last 97,782 % dated 07.07.2026 13:27:15 (stale), bid 75,652 / ask 80,659 @20:26 (20.000 Stk.). Kursdatum 10.12.2026, Berechnungskurs 76,968 %, Berechnungszeitpunkt 11.12.2026, Stueckzinsen 4,732 %. Schlusskurs Vortag not shown. Not labelled clean/dirty; treated as clean. Latest print shown at post-close fetch = Baader 21:09:13; page does not label it a closing/Schluss print; no later print visible.",
+        "source": "onvista https://www.onvista.de/anleihen/A4EWUB (HTTP 200, 1st attempt); ISIN USU2069EAE06; fetched 2026-12-12 (Saturday, venues closed). Venue Baader Trading (Echtzeit) 78,276 % 'gestern, 21:56:12' (= 2026-12-11; timezone not labelled), change +0,705 / +0,91 %, volume 'unbekannt'; bid 75,866 / ask 80,685 @21:56 (1.200.000 Stk. each); last price equals bid/ask midpoint. Later print than stored Baader 78,180 @21:09:13 (same day). Other venues: Frankfurt (verzoegert) 77,720 % 'gestern, 07:02:04', 0 Nom.; Quotrix last 97,782 % dated 07.07.2026 (stale), bid 75,652 / ask 80,659 @20:26. Kursdatum 11.12.2026, Berechnungskurs 76,485 %, Berechnungszeitpunkt 12.12.2026, Stueckzinsen 4,759 %. Not labelled clean/dirty; treated as clean. Not labelled a closing/Schluss print.",
         "quote_kind": "close_clean"
       }
     },
@@ -86,9 +86,9 @@
       "rating_cohort": "single_b",
       "note": "欧元计价，不与美债曲线比；只对 EUR HY 指数(BAMLHE00EHYIOAS)做相对比较",
       "quote": {
-        "price": 75.62,
+        "price": 75.621,
         "as_of": "2026-12-11",
-        "source": "onvista https://www.onvista.de/anleihen/A4EWUD (HTTP 200, 1st attempt); ISIN XS3333139288; EUR; fetched 2026-12-11 ~17:05 ET post-close (European venues closed). Venue Baader Trading 75,620 % 'heute, 21:21:07' (CET reading = 15:21:07 ET; UTC reading = 22:21:07 CET = 16:21:07 ET), change -0,431 / -0,57 %, volume 'unbekannt'; bid 74,355 / ask 76,885 @21:21 (1.000.000 Stk. each); spread 2,530 / 3,29 %. Other venues: Stuttgart last '–', aktuell 73,147 % 'heute, 20:46:42', change -0,547 / -0,74 %, 0 Nom.; Frankfurt (verzoegert) last '–', aktuell 75,835 % dated 20.11.2026 07:13:33 (stale). Kursdatum 10.12.2026, Berechnungskurs 75,750 %, Berechnungszeitpunkt 11.12.2026, Stueckzinsen 4,226 %. Schlusskurs Vortag not shown. Not labelled clean/dirty; treated as clean. Latest print shown at post-close fetch = Baader 21:21:07; page does not label it a closing/Schluss print; no later print visible.",
+        "source": "onvista https://www.onvista.de/anleihen/A4EWUD (HTTP 200, 1st attempt); ISIN XS3333139288; EUR; fetched 2026-12-12 (Saturday). Venue Baader Trading (Echtzeit) 75,621 % 'gestern, 21:59:18' (= 2026-12-11; timezone not labelled), change -0,430 / -0,57 %, volume 'unbekannt'; bid 74,321 / ask 76,920 @21:59 (1.000.000 Stk. each); spread 2,599 / 3,38 %; last price equals bid/ask midpoint. Later print than stored Baader 75,620 @21:21:07 (same day). Other venues: Stuttgart 73,147 % 'gestern, 20:46:42', 0 Nom.; Frankfurt (verzoegert) 75,835 % dated 20.11.2026 (stale). Kursdatum 11.12.2026, Berechnungskurs 75,750 %, Berechnungszeitpunkt 12.12.2026, Stueckzinsen 4,250 %. Not labelled clean/dirty; treated as clean. Not labelled a closing/Schluss print.",
         "quote_kind": "close_clean"
       }
     },
@@ -684,6 +684,20 @@
         "status": "priced",
         "purpose": "Fund eligible data center development expenditures for customer-contracted projects, including equipment purchases and power-related deposits (tenant not named in release)",
         "source": "Issuer 8-K (adsh 0001839341-26-000033, filed 2026-11-30; primary doc core-20261123.htm) EX-99.1 https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/novemberfinancingfacilit.htm (release dated 2026-11-30): 'completed the closing of a $1.125 billion delayed-draw bridge credit agreement', 'initial $925 million draw was made on November 23, 2026', interest 'Secured Overnight Financing Rate' plus '350 basis points (3.50%)' (initially). Date uncertainty: 2026-11-23 (event date / initial draw) vs 2026-11-30 (release); date takes 2026-11-23. Maturity, OID/fees not disclosed -> null. Initial marketed spread not disclosed -> initial_spread_bp null (not estimated). Source word 'closing'; 'priced' is nearest enum value. Issuer is a data center operator/host, not on the dispatched named neocloud list."
+      },
+      {
+        "date": "2026-12-09",
+        "issuer": "Nscale (private UK neocloud; Monarch Compute Campus, West Virginia, for Anthropic)",
+        "instrument": "Project financing for Monarch campus incl. a bridge loan dependent on Nvidia credit guarantees (lenders, size and terms not disclosed; Bloomberg: finishing the campus requires at least $30bn)",
+        "size_usd_mm": null,
+        "base_rate": null,
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": null,
+        "status": "postponed",
+        "purpose": "Fund construction of the Monarch Compute Campus (West Virginia) for Anthropic",
+        "source": "Nscale statement dated 2026-12-09 (Monarch Compute Campus Facebook page) via StockAnalysis 2026-12-10 02:27 ET https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/ (HTTP 200): 'work expected to temporarily pause as we address project financing'; financing expected to close 'in the first quarter of 2027'; Nvidia bridge-loan guarantee talks 'have taken longer than expected' (Bloomberg). Yahoo Finance 2026-12-10 01:05 EST https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html (HTTP 200): delay 'chiefly due to a financing squeeze'; full financing 'not yet secured and current market conditions are causing it to take more time'. Source words 'pause'/'delay'/'not yet secured'; 'postponed' is the nearest enum, not source wording; no marketed syndication or launched bond reported, no lender named. Size $30bn is Bloomberg's cost-to-complete estimate, not a deal size -> size_usd_mm null. date = statement date. Issuer not on the dispatch's explicit named list ('etc.'), private, not US-listed. Also reported in D5 (primary_deal_pulled_or_postponed). Not reflected in manual_flags.primary_deal_pulled_or_postponed (left null) by the 2026-12-12 unattended run: issuer is private/UK, outside the monitored US-listed neocloud cohort, and no marketed syndication or bond launch was pulled (construction pause pending financing) — consistent with earlier non-cohort postponed records; flagged in the report for human review because, unlike those, the stated cause is credit-market conditions."
       }
     ]
   },
